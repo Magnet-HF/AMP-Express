@@ -1,0 +1,15 @@
+# AmpExpress runtime extras.
+#
+# AmpExpress itself needs only Python 3.9+ with tkinter. Everything below is
+# OPTIONAL -- the app starts and encodes files without any of it.
+#
+# Install with:   python install.py        (or: python -m pip install -r requirements.txt)
+
+# Drag-and-drop of files onto the window (Browse... works without it).
+tkinterdnd2>=0.6.2
+
+# PGP signing WITHOUT GnuPG. Only used when no `gpg` program is found --
+# if GnuPG (Gpg4win on Windows) is installed, AmpExpress uses that instead.
+# pgpy 0.6.0 imports the 'imghdr' module, which Python 3.13 removed, so it is
+# skipped on 3.13+ (use GnuPG there).
+pgpy>=0.6.0; python_version < "3.13"
