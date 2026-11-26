@@ -1,0 +1,38 @@
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs and local launchers
+install_log.txt
+*.log
+run_ampexpress.sh
+
+# Personal settings
+.ampexpress/
+settings.json
+
+# Keys and signatures - never commit
+*.asc
+*.gpg
+*.pgp
+*.key
+*.sec
+secring*
+pubring*
+
+# Operational output and messages - never commit
+*.amp
+*.b2s
+*.k2s
+*.sig.*
+*_sig.*
+
+# Release packages (attached to GitHub Releases instead)
+*.zip
